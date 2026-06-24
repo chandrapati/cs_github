@@ -1,4 +1,7 @@
 # cs_github
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=chandrapati.cs_github&left_text=visitors)
+
 This Repo is to deliver the CS Tech exercise Content
 
 **Problem Statement: ** 
